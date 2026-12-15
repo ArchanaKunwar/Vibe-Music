@@ -9,6 +9,10 @@ I have created a lofi hip hop piece using Strudel. It plays very laid back and f
 
 ---
 
+Here's what the code looks like when its running:
+![Project Screenshot](Lofi-Vibe.png)
+
+--
 
 ## What’s in it…
 
