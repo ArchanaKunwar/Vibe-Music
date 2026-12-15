@@ -34,7 +34,7 @@ Here's what the code looks like when its running:
 
 ## How to play…
 
-1. Open [Strudel.cc](https://strudel.cc) (or click on the link above if I provide one)
+1. Open [Strudel.cc](https://strudel.cc) (or click on the link above)
 2. Enter the code below into the strudel editor
 3. Then press `Ctrl + Enter` (or `Cmd + Enter` for Macs) to begin playback
 4. To halt playback press `Ctrl + .` (Or `Cmd + .` for Macs)
