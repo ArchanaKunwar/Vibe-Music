@@ -44,4 +44,4 @@ Here's what the code looks like when its running:
 
 ## License
 
-MIT. You can do anything you like with this.
+This project is licensed under the [MIT License](LICENSE) — see the LICENSE.md file for details.
